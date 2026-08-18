@@ -1,0 +1,27 @@
+.wrap {
+  width: 100%;
+  line-height: 0;
+}
+
+.svg {
+  width: 100%;
+  height: 16px;
+  display: block;
+}
+
+.seamLine {
+  stroke: var(--color-steel);
+  stroke-width: 1;
+}
+
+.rivet {
+  fill: var(--color-graphite-soft);
+  stroke: var(--color-steel-light);
+  stroke-width: 0.5;
+}
+
+@media (min-width: 768px) {
+  .svg {
+    height: 20px;
+  }
+}

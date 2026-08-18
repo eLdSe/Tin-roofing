@@ -1,0 +1,41 @@
+.wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: var(--space-md) 0;
+}
+
+.svg {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+}
+
+.dim {
+  stroke: var(--color-slate-rain-light);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+  opacity: 0.7;
+}
+
+.dimText {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  fill: var(--text-on-dark-muted);
+}
+
+.rivetDot {
+  fill: var(--color-copper);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  fill: var(--text-on-dark);
+}
+
+@media (min-width: 768px) {
+  .wrap {
+    padding: 0;
+  }
+}

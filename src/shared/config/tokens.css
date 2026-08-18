@@ -1,0 +1,54 @@
+:root {
+  /* Palette — "оцинкованный лист + дождь" */
+  --color-zinc: #c7cbce;
+  --color-zinc-light: #dfe2e4;
+  --color-graphite: #23262a;
+  --color-graphite-soft: #2f3338;
+  --color-slate-rain: #4b6478;
+  --color-slate-rain-light: #7893a8;
+  --color-copper: #c2660e;
+  --color-copper-hover: #a8560a;
+  --color-steel: #8a8f94;
+  --color-steel-light: #b7bbbe;
+  --color-paper: #f5f3ee;
+  --color-paper-dim: #e8e5dd;
+
+  --text-on-dark: #f0f0ee;
+  --text-on-dark-muted: #a6acb0;
+  --text-on-light: #23262a;
+  --text-on-light-muted: #565b60;
+
+  /* Type */
+  --font-display: 'Archivo', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Spacing scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* Layout */
+  --container-width: 1280px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 160ms;
+  --dur-base: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

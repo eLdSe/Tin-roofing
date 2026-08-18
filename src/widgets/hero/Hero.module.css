@@ -1,0 +1,111 @@
+.hero {
+  background-color: var(--color-graphite);
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(199, 203, 206, 0.035) 0px,
+    rgba(199, 203, 206, 0.035) 2px,
+    transparent 2px,
+    transparent 14px
+  );
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-lg);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-slate-rain-light);
+  margin: 0 0 var(--space-xs);
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 2.4rem;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  color: var(--text-on-dark);
+  margin: 0 0 var(--space-sm);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 -1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.headlineAccent {
+  color: var(--color-copper);
+}
+
+.subline {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--text-on-dark-muted);
+  max-width: 42ch;
+  margin: 0 0 var(--space-md);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-lg);
+}
+
+.ctaRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.ctaRow > * {
+  width: 100%;
+}
+
+.badge {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-on-dark-muted);
+  border: 1px solid var(--color-graphite-soft);
+  background-color: rgba(255, 255, 255, 0.03);
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--radius-sm);
+}
+
+.seamWrap {
+  margin-top: var(--space-xl);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding-top: var(--space-2xl);
+    padding-bottom: var(--space-xl);
+  }
+
+  .headline {
+    font-size: 3.2rem;
+  }
+
+  .ctaRow {
+    flex-direction: row;
+  }
+
+  .ctaRow > * {
+    width: auto;
+  }
+
+  .grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: start;
+    gap: var(--space-xl);
+  }
+}
+
+@media (min-width: 1200px) {
+  .headline {
+    font-size: 3.8rem;
+  }
+}
